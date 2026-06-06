@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krutibandhu Bhol | Creative Developer & Editor</title>
+  <meta name="description" content="Premium portfolio of Krutibandhu Bhol, specializing in creative development, motion graphics, and video editing.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Trail -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="container">
+      <a href="#" class="logo">KB<span>.</span></a>
+      <nav>
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-secondary" style="padding: 0.5rem 1.2rem; font-size: 0.85rem;">Let's Talk</a>
+      </nav>
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <!-- Hero Background Video -->
+    <div class="hero-video-container">
+      <video autoplay loop muted playsinline id="hero-avatar-video">
+        <source src="avatar.mp4" type="video/mp4">
+        <!-- High-quality Mixkit CDN futuristic city background fallback if avatar.mp4 doesn't exist -->
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-futuristic-science-fiction-digital-interface-31953-large.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video-overlay"></div>
+      <div class="hero-grid-overlay"></div>
+    </div>
+
+    <!-- Glow Orbs in Background -->
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+
+    <div class="container">
+      <div class="hero-content-wrapper">
+        <!-- Content constrained to the left (Columns 1-7 on desktop) -->
+        <div class="hero-text-content">
+          <div class="hero-badge">Available for Projects</div>
+          <h1 class="hero-title text-gradient">Krutibandhu Bhol</h1>
+          <div class="hero-profession">
+            I craft digital <span class="typing-text text-cyan-gradient" data-words='["Experiences", "Motion Graphics", "Analytics", "AI Solutions", "Code Solutions"]'>Experiences</span>
+          </div>
+          <p class="hero-intro">
+            MCA candidate combining database engineering, web development logic, and modern editing workflows to build high-end interactive systems and visual content.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Get In Touch
+              <span class="btn-icon"><i class="fas fa-envelope"></i></span>
+            </a>
+            <button id="audio-toggle" class="btn btn-secondary">
+              <span class="btn-icon" style="transform: none;"><i class="fas fa-volume-mute" id="audio-icon"></i></span>
+              <span id="audio-text">Unmute</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="glow-orb glow-orb-1" style="top: 40%; left: -20%;"></div>
+    <div class="container reveal">
+      <div class="about-grid">
+        <div class="about-content glass-panel">
+          <div class="section-subtitle">01 / Profile</div>
+          <h2 class="section-title text-gradient">The Intersection of Logic & Vision</h2>
+          <div class="about-text">
+            <p>
+              I am an MCA candidate at IMIT Cuttack with an intense focus on bridging analytical engineering and visual arts. Having solved more than 850+ complex coding and data problems across python, SQL, and database systems, I treat code as the structural backbone of creation.
+            </p>
+            <p>
+              Simultaneously, my work in motion design, video editing, and digital production allows me to shape visual stories that capture attention. Whether designing frontend systems for startups like AsthaConnect, structuring scalable backend interfaces, or editing viral short-form assets, I design to make an impact.
+            </p>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card glass-panel floating-element">
+            <div class="stat-number">850+</div>
+            <div class="stat-label">Analytics Solved</div>
+          </div>
+          <div class="stat-card glass-panel floating-element" style="animation-delay: 1.5s;">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div class="stat-card glass-panel floating-element" style="animation-delay: 3s;">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Videos Edited</div>
+          </div>
+          <div class="stat-card glass-panel floating-element" style="animation-delay: 4.5s;">
+            <div class="stat-number">99%</div>
+            <div class="stat-label">Retention Rate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container reveal">
+      <div class="services-intro">
+        <div class="section-subtitle">02 / Expertise</div>
+        <h2 class="section-title text-gradient">Services I Deliver</h2>
+        <p style="color: var(--text-secondary);">Empowering brands and startups through sleek interfaces and high-conversion visual design.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card glass-panel">
+          <div class="service-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3 class="service-title">Web Development</h3>
+          <p class="service-desc">
+            Building premium, responsive websites featuring smooth client-side interactions, custom typography, clean structures, and performance optimization.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card glass-panel">
+          <div class="service-icon">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h3 class="service-title">Building AI Models</h3>
+          <p class="service-desc">
+            Training and deploying machine learning models. Structuring custom predictive pipelines, regression algorithms, clustering models, and feature engineering solutions in Python.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card glass-panel">
+          <div class="service-icon">
+            <i class="fas fa-chart-pie"></i>
+          </div>
+          <h3 class="service-title">Analytics & BI</h3>
+          <p class="service-desc">
+            Leveraging Python, SQL, and Tableau to clean complex data stores, perform trend forecasting, and build interactive stakeholder insights.
+          </p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card glass-panel">
+          <div class="service-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <h3 class="service-title">Video Editing & Designing</h3>
+          <p class="service-desc">
+            Editing high-end video content, explainers, and advertisements. Implementing narrative pacing, color correction, voice balance, SFX tracks, and smooth visual styling.
+          </p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card glass-panel">
+          <div class="service-icon">
+            <i class="fas fa-rectangle-ad"></i>
+          </div>
+          <h3 class="service-title">Ad Creatives</h3>
+          <p class="service-desc">
+            Developing high-impact visual creatives and short product ads for digital advertising platforms designed to boost conversion rates and engagement.
+          </p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card glass-panel">
+          <div class="service-icon">
+            <i class="fas fa-bezier-curve"></i>
+          </div>
+          <h3 class="service-title">Motion Graphics</h3>
+          <p class="service-desc">
+            Designing clean logo loops, futuristic interface explanations, title text tracks, and custom keyframed graphics that bring static visuals to life.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="glow-orb glow-orb-2" style="bottom: 30%; right: -20%;"></div>
+    <div class="container reveal">
+      <div class="projects-header">
+        <div>
+          <div class="section-subtitle">03 / Portfolio</div>
+          <h2 class="section-title text-gradient">Featured Work</h2>
+        </div>
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="Web Development">Web Dev</button>
+          <button class="filter-tab" data-filter="Building AI Models">AI Models</button>
+          <button class="filter-tab" data-filter="Motion Graphics">Motion</button>
+          <button class="filter-tab" data-filter="Video Editing & Designing">Video Editing</button>
+          <button class="filter-tab" data-filter="Ad Creatives">Ads</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 (Web) -->
+        <div class="project-card" data-category="Web Development" data-id="p1">
+          <div class="project-image-container">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="SaaS Dashboard">
+            <div class="project-overlay">
+              <span class="project-category">Web Development</span>
+              <h3 class="project-title">Interactive SaaS Analytics Dashboard</h3>
+              <span class="project-link-indicator">View Details <i class="fas fa-chevron-right"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 (Motion) -->
+        <div class="project-card" data-category="Motion Graphics" data-id="p2">
+          <div class="project-image-container">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Explainer Motion Graphics">
+            <div class="project-overlay">
+              <span class="project-category">Motion Graphics</span>
+              <h3 class="project-title">Futuristic Explainer Motion Graphics</h3>
+              <span class="project-link-indicator">View Details <i class="fas fa-chevron-right"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 (AI Models) -->
+        <div class="project-card" data-category="Building AI Models" data-id="p3">
+          <div class="project-image-container">
+            <img src="https://images.unsplash.com/photo-1527474305487-b87b222841cc?auto=format&fit=crop&w=800&q=80" alt="AI Model">
+            <div class="project-overlay">
+              <span class="project-category">Building AI Models</span>
+              <h3 class="project-title">Customer Segmentation AI Model</h3>
+              <span class="project-link-indicator">View Details <i class="fas fa-chevron-right"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 (Video Editing) -->
+        <div class="project-card" data-category="Video Editing & Designing" data-id="p4">
+          <div class="project-image-container">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="Tech Documentary">
+            <div class="project-overlay">
+              <span class="project-category">Video Editing & Designing</span>
+              <h3 class="project-title">Educational Tech Documentary</h3>
+              <span class="project-link-indicator">View Details <i class="fas fa-chevron-right"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 (Ads) -->
+        <div class="project-card" data-category="Ad Creatives" data-id="p5">
+          <div class="project-image-container">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Product Ads">
+            <div class="project-overlay">
+              <span class="project-category">Ad Creatives</span>
+              <h3 class="project-title">High-Conversion Product Ad Creatives</h3>
+              <span class="project-link-indicator">View Details <i class="fas fa-chevron-right"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 (Web) -->
+        <div class="project-card" data-category="Web Development" data-id="p6">
+          <div class="project-image-container">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80" alt="AsthaConnect">
+            <div class="project-overlay">
+              <span class="project-category">Web Development</span>
+              <h3 class="project-title">AsthaConnect App UI & Architecture</h3>
+              <span class="project-link-indicator">View Details <i class="fas fa-chevron-right"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <div class="container reveal">
+      <div class="testimonials-intro">
+        <div class="section-subtitle">04 / Feedback</div>
+        <h2 class="section-title text-gradient">Client Reviews</h2>
+        <p style="color: var(--text-secondary);">Here is what my collaborators and clients say about working together.</p>
+      </div>
+
+      <div class="testimonials-slider glass-panel">
+        <div class="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-card active">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">
+              "Krutibandhu developed a highly optimized customer segmentation machine learning pipeline for our data operations. His model accuracy and clean feature engineering techniques directly improved our campaign targeting conversion."
+            </p>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&h=100&q=80" alt="Client 1" class="client-image">
+              <div class="client-details">
+                <h4 class="client-name">Jessica Miller</h4>
+                <p class="client-company">Principal Data Scientist, Fractal Analytics</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">
+              "Working with Krutibandhu on our chatbot intent classification model was an excellent experience. He designed robust preprocessing pipelines and fine-tuned classifier models that resolved critical intent overlaps in our system."
+            </p>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80" alt="Client 2" class="client-image">
+              <div class="client-details">
+                <h4 class="client-name">Marcus Vance</h4>
+                <p class="client-company">Product Lead, Yellow.ai</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">
+              "We partnered with Krutibandhu to implement a predictive delivery-time model. His structured XGBoost training pipelines and feature selection algorithms cut down our prediction errors by 14%."
+            </p>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=100&h=100&q=80" alt="Client 3" class="client-image">
+              <div class="client-details">
+                <h4 class="client-name">Rohan Das</h4>
+                <p class="client-company">Engineering Manager, Locus</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">
+              "Krutibandhu designed a student performance analytics model that helped us identify learning gaps early. The prediction accuracy of the model, combined with his SQL dashboards, gave our faculty invaluable insights."
+            </p>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=100&h=100&q=80" alt="Client 4" class="client-image">
+              <div class="client-details">
+                <h4 class="client-name">Priya Sen</h4>
+                <p class="client-company">Managing Director, SS Tutorials</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">
+              "Krutibandhu designed a robust predictive analytics engine and integrated it into our core platform. His expertise in machine learning and database systems helped us forecast server demands with high precision."
+            </p>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80" alt="Client 5" class="client-image">
+              <div class="client-details">
+                <h4 class="client-name">Aravind Sharma</h4>
+                <p class="client-company">Co-Founder, Techorglimited</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn prev" aria-label="Previous Testimonial"><i class="fas fa-chevron-left"></i></button>
+          <button class="slider-btn toggle-play" aria-label="Pause Slideshow"><i class="fas fa-pause" id="play-pause-icon"></i></button>
+          <button class="slider-btn next" aria-label="Next Testimonial"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="glow-orb glow-orb-1" style="top: 70%; left: -10%;"></div>
+    <div class="container reveal">
+      <div class="skills-grid">
+        <div class="skills-left">
+          <div class="section-subtitle">05 / Capabilities</div>
+          <h2 class="section-title text-gradient">Tools & Technologies</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 2.5rem; line-height: 1.8;">
+            I use a wide set of programming languages, databases, analytics boards, and editing programs to build and optimize content assets.
+          </p>
+          <div class="skills-list">
+            <!-- Skill 1 -->
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python & SQL Data Analytics</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="95%"></div>
+              </div>
+            </div>
+
+            <!-- Skill 2 -->
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Frontend Engineering (HTML, CSS, JS)</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="90%"></div>
+              </div>
+            </div>
+
+            <!-- Skill 3 -->
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Motion Design & After Effects</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="85%"></div>
+              </div>
+            </div>
+
+            <!-- Skill 4 -->
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Video Editing (Premiere Pro & DaVinci)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percentage="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-badges">
+          <div class="skill-badge glass-panel">
+            <i class="fab fa-python"></i>
+            <span>Python</span>
+          </div>
+          <div class="skill-badge glass-panel">
+            <i class="fas fa-database"></i>
+            <span>SQL / MySQL</span>
+          </div>
+          <div class="skill-badge glass-panel">
+            <i class="fab fa-html5"></i>
+            <span>HTML5</span>
+          </div>
+          <div class="skill-badge glass-panel">
+            <i class="fab fa-css3-alt"></i>
+            <span>CSS3</span>
+          </div>
+          <div class="skill-badge glass-panel">
+            <i class="fab fa-js"></i>
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-badge glass-panel">
+            <i class="fab fa-figma"></i>
+            <span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container reveal">
+      <div class="contact-grid">
+        <!-- Info Column -->
+        <div class="contact-info-panel glass-panel">
+          <div>
+            <div class="section-subtitle">06 / Connect</div>
+            <h2 class="section-title text-gradient">Start a Project</h2>
+            <p style="color: var(--text-secondary); line-height: 1.7;">
+              Have an idea for a website, explainer video, or visual asset? Shoot me a message and let's configure something premium.
+            </p>
+          </div>
+
+          <div class="contact-detail-items">
+            <!-- Email -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <div class="contact-detail-value"><a href="mailto:krutibandhu.3bhol@gmail.com">krutibandhu.3bhol@gmail.com</a></div>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <div class="contact-detail-label">Location</div>
+                <div class="contact-detail-value"><span>Cuttack, Odisha, India</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem;">Follow me on socials</p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/krutibandhu-bhol-85622a363/" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://github.com/krutibandhu" target="_blank" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.instagram.com/_kruti__06/" target="_blank" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="contact-form-panel glass-panel">
+          <form>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email</label>
+                <input type="email" id="form-email" class="form-input" placeholder="Your Email" required>
+              </div>
+              <div class="form-group full-width">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" class="form-input" placeholder="Project Subject" required>
+              </div>
+              <div class="form-group full-width">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" class="form-input" placeholder="Tell me about your project..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              Send Message
+              <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Details Modal Popup -->
+  <div class="project-modal">
+    <div class="modal-content glass-panel">
+      <button class="modal-close" aria-label="Close details popup"><i class="fas fa-times"></i></button>
+      <div class="modal-grid">
+        <div>
+          <img src="" alt="Project Image" class="modal-image">
+        </div>
+        <div>
+          <span class="modal-category">Category</span>
+          <h3 class="modal-title">Project Title</h3>
+          <p class="modal-desc">Project description details go here...</p>
+          
+          <div class="modal-meta-list">
+            <div class="modal-meta-item">
+              <span class="modal-meta-label">Client</span>
+              <span class="modal-meta-value">Client Name</span>
+            </div>
+            <div class="modal-meta-item">
+              <span class="modal-meta-label">Date</span>
+              <span class="modal-meta-value">Date Value</span>
+            </div>
+            <div class="modal-meta-item">
+              <span class="modal-meta-label">Technologies</span>
+              <span class="modal-meta-value">Tools Listing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <a href="#" class="logo">KB<span>.</span></a>
+        <div class="footer-copyright">
+          &copy; 2026 Krutibandhu Bhol | Crafted for high-end digital design.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Javascript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
